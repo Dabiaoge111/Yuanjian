@@ -89,3 +89,17 @@ Windows 11 x64，使用 .NET Framework 4.8、WPF 和系统 SQLite。无需还原
 从 [数据接口](src/core/Contracts.cs) 或 [应用入口](src/Program.cs) 开始阅读。[MIT 许可证](LICENSE) · [提交反馈](https://github.com/Dabiaoge111/Yuanjian/issues/new/choose)
 
 截图均使用虚构内容。完整随手记首页来自 0.4.8 r3，其余为 0.4.8 发布版实拍。反馈时请用虚构内容，避免公开真实日记与备份。
+
+## 支持原笺
+
+如果原笺陪你记下了值得珍藏的一天，欢迎请我喝杯咖啡。给项目点一颗 Star 也是一份鼓励。
+
+<details>
+<summary>☕ 请我喝杯咖啡 · 展开微信收款码</summary>
+
+<p align="center">
+  <img src="assets/wechat.jpg" width="288" alt="原笺作者的微信收款码"><br>
+  <sub>微信扫码 · 自愿支持，金额随心 · 付款前请核对收款人</sub>
+</p>
+
+</details>
