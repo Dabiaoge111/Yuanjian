@@ -1,0 +1,7 @@
+/build/
+/dist/
+*.yjb
+*.db*
+*.sqlite*
+.vs/
+*.user

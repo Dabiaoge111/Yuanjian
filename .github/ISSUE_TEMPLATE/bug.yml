@@ -1,0 +1,23 @@
+name: 使用问题
+description: 用虚构内容描述可以复现的问题
+body:
+  - type: markdown
+    attributes:
+      value: 这里的内容公开可见。请勿上传真实日记、备份、日志、个人路径或含私人信息的截图。
+  - type: input
+    id: version
+    attributes:
+      label: 原笺版本、Windows 版本和屏幕缩放
+      placeholder: 例如 0.4.8、Windows 11、150%
+  - type: textarea
+    id: steps
+    attributes:
+      label: 在演示空间里怎样复现？
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期结果和实际结果
+    validations:
+      required: true
