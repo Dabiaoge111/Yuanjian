@@ -6,7 +6,15 @@ A small, offline journal for Windows with a Simplified Chinese interface. Captur
 
 This preview is unsigned. Compare the SHA-256 with the [release notes](https://github.com/Dabiaoge111/Yuanjian/releases/latest) before running.
 
-![Choose a date for a letter to your future self](../assets/view-calendar.svg)
+![Full journal editor](../assets/view-home.svg)
+
+## Letters to your future self
+
+Choose a day to open your letter using the calendar. On that day, revisit it in the mailbox and write back.
+
+![Writing a letter with its opening date in the upper right](../assets/view-letter.svg)
+
+## Quick start
 
 - Choose **体验演示** to try a separate demo space or **开始使用原笺** for your personal journal.
 - Press Ctrl + Alt + J for quick capture or Ctrl + Alt + K for the full editor. Ctrl + Enter saves. Esc keeps your draft.
