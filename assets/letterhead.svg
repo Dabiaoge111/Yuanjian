@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title">
+<title id="title">原笺 · 写给未来的自己</title>
+<defs>
+ <linearGradient id="sky" x2="1" y2=".45"><stop stop-color="#f7f6fe"/><stop offset="1" stop-color="#dfe4fc"/></linearGradient>
+ <linearGradient id="ink" x2=".7" y2="1"><stop stop-color="#8189e5"/><stop offset="1" stop-color="#504fb5"/></linearGradient>
+ <linearGradient id="paper" x2=".1" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#f6f3fa"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="210%"><feDropShadow dx="2" dy="15" stdDeviation="15" flood-color="#343478" flood-opacity=".22"/></filter>
+ <clipPath id="bounds"><rect width="1200" height="420" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<g fill="none" stroke="white" stroke-width="1.6" opacity=".8">
+<circle cx="936" cy="212" r="248"/><circle cx="936" cy="212" r="290"/><circle cx="936" cy="212" r="337"/>
+</g>
+<g transform="translate(74 77)">
+<rect width="49" height="49" rx="12" fill="url(#ink)"/><path d="M9 38C16 14 34 34 40 11" stroke="white" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+<text x="66" y="36" fill="#353554" font-size="32" font-weight="600" font-family="Microsoft YaHei, PingFang SC, sans-serif">原笺</text>
+<text x="154" y="34" fill="#62658c" font-family="Segoe UI, sans-serif" font-size="21" letter-spacing="5">YUANJIAN</text>
+<text x="-3" y="165" fill="#272847" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="63" font-weight="bold" letter-spacing="2">写给未来的自己</text>
+<text x="1" y="235" fill="#555980" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="27">再过一年，你还会记得今天的晚风吗？</text>
+</g>
+<g transform="translate(935 214) rotate(-9)" filter="url(#shadow)">
+<path d="M-172 -40L-16 -162Q0 -175 16 -162L172 -40V146H-172Z" fill="#494699"/>
+<rect x="-145" y="-117" width="290" height="237" rx="9" fill="url(#paper)"/>
+<path d="M-111 -76h78M-111 -44H31M-111 -16H92M-111 12H66" stroke="#c7c7db" fill="none" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(64 -99) rotate(7 30 34)">
+<rect width="60" height="69" rx="1" fill="#dce2ff" stroke="#fff" stroke-dasharray="3 4" stroke-width="4"/>
+<circle cx="38" cy="22" r="11" fill="#ffa780"/>
+<path d="M5 43Q19 26 31 39L55 28V62H5" fill="#959ddf"/><path d="M5 48Q32 54 55 37V62H5" fill="#676aca"/>
+</g>
+<path d="M-172 -40L0 63 172 -40V140Q172 151 161 151H-161Q-172 151 -172 140Z" fill="url(#ink)"/>
+<path d="M-170 147L-17 47Q0 36 17 47L170 147Q167 152 159 152H-159Q-167 152 -170 147" fill="#777ad7"/>
+<path d="M-169 146L-17 47Q0 36 17 47L169 146" stroke="#aeb2fc" stroke-width="1.6" fill="none"/>
+<circle cy="57" r="23" fill="#f9c2a0"/><circle cy="57" r="18" fill="#ec956e"/><path d="M-10 65C-6 52 7 63 10 49" fill="none" stroke="#fff6df" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<path d="M705 101q0 18 17 18-17 0-17 18 0-18-17-18 17 0 17-18M1135 270q0 12 12 12-12 0-12 12 0-12-12-12 12 0 12-12" fill="#797ed7"/>
+</g></svg>

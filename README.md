@@ -1,33 +1,34 @@
+![原笺 · 写给未来的自己。再过一年，你还会记得今天的晚风吗？](assets/letterhead.svg)
+
 <div align="center">
-  <img src="assets/mark.svg" width="76" alt="原笺图标">
-  <h1>原笺 · Yuanjian</h1>
-  <p><strong>随手记下今天，写给以后的自己。</strong></p>
-  <p>一款常驻 Windows 托盘的中文日记本。无需注册，离线可用，日记留在本机。</p>
-  <p><a href="https://github.com/Dabiaoge111/Yuanjian/releases/latest/download/Yuanjian.exe"><img src="assets/download.svg" width="238" alt="下载 Windows 免安装版"></a></p>
-  <p>Windows 11 x64　·　约 318 KB　·　MIT 开源</p>
+  <p><strong>一款能给未来的自己寄信的 Windows 日记本。</strong><br>今天写下，选个日子拆开。读到那封信时，再给过去的自己回几句。</p>
+  <a href="https://github.com/Dabiaoge111/Yuanjian/releases/latest/download/Yuanjian.exe"><img src="assets/download.svg" width="238" alt="下载 Windows 免安装版"></a>
+  <p>Windows 11 x64　·　约 318 KB　·　无需注册　·　离线可用</p>
   <p><a href="https://github.com/Dabiaoge111/Yuanjian/releases/latest">发行说明与校验值</a>　 · 　<a href="docs/guide.md">使用与备份</a>　 · 　<a href="docs/english.md">English</a></p>
 </div>
 
-<p align="center"><img src="assets/mini.png" width="580" alt="迷你随手记，写下风从河面吹来，带着草木的清香。"></p>
+## 第一封信，写给一年后的你
 
-在电脑前忙了一天，忽然想起傍晚路过河边时的风。按 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>J</kbd>，写下一句话，按 <kbd>Ctrl</kbd> + <kbd>Enter</kbd>，回到刚才的窗口。
+> 再过一年，你还会记得今天的晚风吗？  
+> 我沿河走到桥的另一头，发现了一家小小的面包店。后来，你带谁去过？
 
-## 写给一年后的自己
+在随手记里点 **信封**，就能开始写信。点日历选一个日子，可以是 100 天后、下个生日，或是你在等的某一天。
 
-「再过一年，你还会记得今天的晚风吗？」
+[![写信时选择一年后开启，右上角显示约定日期](assets/view-calendar.svg)](assets/calendar.png)
 
-点信封，选一个未来的日子。寄出的信会安静地待在时光信箱，和日常笔记分开。到那天，打开「回看」，可以给过去的自己写一封回信。
+**寄出以后**，信会留在本机的「回看 → 时光信箱」。它和日常笔记分开，未拆时也不会被随机翻出来。想提前拆信，需要再次确认。
 
-<p align="center"><img src="assets/letter-writing.png" width="780" alt="写给未来的自己，右上角显示约定开启日"></p>
+**到了那天**，打开「待开启」，读一读当时的心情。你可以给那时的自己回信。原来的话和今天的回答会各自保留。
 
-## 从一条记录，回到当时的生活
+## 平常的日子，也可以只写一句
 
-| 原笺簿 · 找某一天 | 回看 · 随机翻一页 |
-| --- | --- |
-| [![按日历查看图文记录](assets/shelf.png)](assets/shelf.png) | [![在回看页原地翻出往日笔记](assets/random.png)](assets/random.png) |
-| 按写作日期、关键词、标签或收藏查找。点开清单，看看周末想去的地方。 | 点「翻开一页」，读一条以前的记录。想说的话可以写在下面，原文和回信各自保留。 |
+**随手记**　按 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>J</kbd> 唤起小窗，写一句，按 <kbd>Ctrl</kbd> + <kbd>Enter</kbd> 保存并回到刚才的窗口。想加照片、列清单，用 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>K</kbd> 打开完整编辑器。
 
-**还有些事，值得多写几行。** 按 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>K</kbd> 打开完整随手记，拖进照片，写份清单，加一个 `#周末`。如果只想过段时间再看，在笔记详情里预约重读就好。
+**原笺簿**　还记得是哪天，就打开日历。只记得「面包店」三个字，也能搜到那篇散步清单。
+
+**随机重逢**　没有特别想找的，就在「回看」里点「翻开一页」。一条过去的记录会在下方展开。
+
+<p align="center"><a href="assets/shelf.png"><img src="assets/view-shelf.svg" width="49%" alt="原笺簿 · 按日期翻找"></a> <a href="assets/random.png"><img src="assets/view-random.svg" width="49%" alt="回看 · 随机重逢"></a></p>
 
 ## 现在试一条
 
